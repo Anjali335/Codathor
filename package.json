@@ -1,0 +1,13 @@
+﻿{
+  "name": "codathor-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Codathor - Coding challenges, job prep, and learning paths platform",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node backend/src/server.js"
+  },
+  "keywords": ["codathor", "coding", "competitions"],
+  "author": "",
+  "license": "ISC"
+}

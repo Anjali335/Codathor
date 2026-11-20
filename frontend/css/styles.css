@@ -201,7 +201,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-          background-image: url('vector.svg');
+          background-image: url('../assets/vector.svg');
             animation: float 20s ease-in-out infinite;
         }
         
@@ -293,7 +293,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-  background-image: url('vector.svg');
+  background-image: url('../assets/vector.svg');
 
   z-index: -1;
   animation: float 20s ease-in-out infinite;
@@ -793,7 +793,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-  background-image: url('vector.svg');
+  background-image: url('../assets/vector.svg');
 
   z-index: -1;
   animation: float 20s ease-in-out infinite;
